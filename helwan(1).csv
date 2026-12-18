@@ -1,0 +1,38 @@
+﻿id,area_m2,bedrooms,bathrooms,price_egp,location,source,card_position,source_url
+H01,185,3,2,3200000,"Helwan, Cairo",D5,2,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H02,113,4,1,1500000,"Ain Helwan, Helwan",D5,3,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H03,200,3,2,3250000,"Helwan El Sharkeya, Helwan",D5,4,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H04,100,3,1,750000,"Al Masaken Aleqtisadiah, Helwan",D5,5,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H05,165,3,2,1200000,"Helwan, Cairo",D5,6,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H06,150,2,1,1800000,"Helwan, Cairo",D5,7,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H07,90,3,1,1100000,"Helwan El Sharkeya, Helwan",D5,8,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H08,100,2,1,1500000,"Wadi Houf, Helwan",D5,9,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H09,127,3,2,1400000,"Manshiyat Helwan El Gedida, Helwan",D5,10,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H10,160,3,1,2000000,"Helwan El Sharkeya, Helwan",D5,11,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/
+H11,175,3,2,2922500,حلوان، القاهرة,D0,11,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/
+H12,185,3,2,3000000,"Wadi Houf, Helwan",D8,2,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H13,110,3,1,1600000,"Helwan, Cairo",D8,5,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H14,105,2,1,1600000,"Helwan El-Balad, Helwan",D8,6,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H15,145,3,2,2500000,"Helwan, Cairo",D8,7,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H16,221,4,3,3250000,"Helwan El Sharkeya, Helwan",D8,8,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H17,120,2,1,2250000,"Wadi Houf, Helwan",D8,9,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H18,150,3,1,2200000,"Helwan El Sharkeya, Helwan",D8,10,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H19,117,3,2,1600000,"Ain Helwan, Helwan",D8,11,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H20,147,3,2,1550000,"Helwan El-Balad, Helwan",D8,12,https://www.dubizzle.com.eg/en/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H21,175,3,2,1870000,حلوان الشرقية، حلوان,D3,1,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H22,115,2,1,1250000,حلوان البلد، حلوان,D3,2,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H23,180,3,2,3250000,حلوان، القاهرة,D3,3,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H24,75,2,1,950000,حلوان، القاهرة,D3,4,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H25,192,3,2,3400000,حلوان، القاهرة,D3,5,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H26,100,2,1,1450000,حلوان الشرقية، حلوان,D3,6,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H27,170,3,1,2500000,حلوان، القاهرة,D3,7,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H28,70,2,1,1000000,وادي حوف، حلوان,D3,8,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H29,170,3,1,2040000,حلوان الشرقية، حلوان,D3,9,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H30,100,2,1,1200000,وادي حوف، حلوان,D3,10,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H31,120,3,1,1990000,حلوان، القاهرة,D3,11,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H32,170,3,2,2750000,حلوان، القاهرة,D3,12,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H33,154,3,1,3200000,حلوان الشرقية، حلوان,D3,15,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H34,130,3,1,1000000,حلوان الشرقية، حلوان,D3,16,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%AD%D9%84%D9%88%D8%A7%D9%86/
+H35,150,4,2,2850000,حلوان الشرقية، حلوان,D18,1,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%B4%D9%82%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%B9/
+H37,100,3,1,670000,حلوان، القاهرة,D18,10,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%B4%D9%82%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%B9/
+H38,240,3,2,4300000,حلوان، القاهرة,D16,2,https://www.dubizzle.com.eg/properties/apartments-duplex-for-sale/helwan/q-%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9/
