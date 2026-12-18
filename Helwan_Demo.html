@@ -1,0 +1,35 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Helwan | Apartment estimator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:#163545;font:16px/1.5 system-ui}main{max-width:1020px;margin:auto;padding:5vh 4%}header{color:#087970;font-weight:750;letter-spacing:2px;font-size:13px}h1{font-size:clamp(30px,4vw,46px);letter-spacing:-1.5px;margin:10px 0 26px}section{display:grid;grid-template-columns: 2fr 3fr;gap:18px}article,form{background:white;border:1px solid #dbe3de;border-radius:20px;padding:24px}form{background:#113747;color:white}h2{margin:0;font-size:21px}strong{font-size:clamp(26px,3vw,34px);display:block;color:#8ee6ce;font-variant-numeric:tabular-nums}label{display:block;margin-top:21px}output{float:right;font-weight:bold}input{display:block;width:100%;margin:12px 0;accent-color:#84e5cd}button{background:none;color:white;border:1px solid #86a7b0;padding:8px 18px;border-radius:30px;cursor:pointer;margin-top:10px}svg{width:100%;display:block}small,p{color:#486270}p{max-width:790px}b{color:#123847}footer{margin-top:22px} @media(max-width:740px){section{grid-template-columns:1fr}article,form{padding:18px}main{padding-top:25px}}
+</style>
+<main><header>HELWAN &nbsp; / &nbsp; CAIRO &nbsp; · &nbsp; LINEAR REGRESSION</header><h1>Apartment price estimator</h1>
+<section><form>Estimated asking price<strong aria-live=polite id=price></strong>
+<label>Area <output></output><input type=range min=70 max=240 value=120></label>
+<label>Bedrooms <output></output><input type=range min=2 max=4 value=3></label>
+<label>Bathrooms <output></output><input type=range min=1 max=3 value=2></label>
+<button type=reset>Reset example</button></form>
+<article><h2>How area affects the estimate</h2><small id=caption></small>
+<svg viewBox="0 0 440 290" role=img aria-label="Regression line with current estimate and apartment listings"></svg>
+<small><span style="color:#c24b1c">━ Model</span> &nbsp; <span style="color:#087970">● Same room counts</span> &nbsp; ● Other layouts</small></article></section>
+<footer><b>How close were the estimates?</b><p>Across 8 test listings, the average absolute error was <b>EGP 366,540</b>. The model learned from 29 other listings. It ignores factors like street, floor and condition. Some room combinations have few or no examples.</p><small>Learning demo only · Asking prices are not confirmed sales. All calculations run on this device.</small></footer></main>
+<script>
+const [mu,sd,w,b,rows,prices]=[[143.82758620689654, 2.793103448275862, 1.4482758620689655], [41.54936321809006, 0.5495647396727319, 0.5623967734586237], [781160.3787383566, 16495.00490361576, -54671.270615289395], 2100775.862068961, [[185.0, 3.0, 2.0], [113.0, 4.0, 1.0], [200.0, 3.0, 2.0], [100.0, 3.0, 1.0], [165.0, 3.0, 2.0], [150.0, 2.0, 1.0], [90.0, 3.0, 1.0], [100.0, 2.0, 1.0], [127.0, 3.0, 2.0], [160.0, 3.0, 1.0], [175.0, 3.0, 2.0], [185.0, 3.0, 2.0], [110.0, 3.0, 1.0], [105.0, 2.0, 1.0], [145.0, 3.0, 2.0], [221.0, 4.0, 3.0], [120.0, 2.0, 1.0], [150.0, 3.0, 1.0], [117.0, 3.0, 2.0], [147.0, 3.0, 2.0], [175.0, 3.0, 2.0], [115.0, 2.0, 1.0], [180.0, 3.0, 2.0], [75.0, 2.0, 1.0], [192.0, 3.0, 2.0], [100.0, 2.0, 1.0], [170.0, 3.0, 1.0], [70.0, 2.0, 1.0], [170.0, 3.0, 1.0], [100.0, 2.0, 1.0], [120.0, 3.0, 1.0], [170.0, 3.0, 2.0], [154.0, 3.0, 1.0], [130.0, 3.0, 1.0], [150.0, 4.0, 2.0], [100.0, 3.0, 1.0], [240.0, 3.0, 2.0]], [3.2, 1.5, 3.25, 0.75, 1.2, 1.8, 1.1, 1.5, 1.4, 2.0, 2.9225, 3.0, 1.6, 1.6, 2.5, 3.25, 2.25, 2.2, 1.6, 1.55, 1.87, 1.25, 3.25, 0.95, 3.4, 1.45, 2.5, 1.0, 2.04, 1.2, 1.99, 2.75, 3.2, 1.0, 2.85, 0.67, 4.3]];
+const q=s=>document.querySelector(s), controls=[...document.querySelectorAll('input')];
+function draw(){
+ const [a,r,t]=controls.map(el=>+el.value);
+ controls.forEach((el,i)=>el.previousElementSibling.value=el.value+(i?'':' m²'));
+ const predict=x=>[x,r,t].reduce((sum,v,i)=>sum+(v-mu[i])/sd[i]*w[i],b);
+ q('#price').textContent='EGP '+Math.round(predict(a)).toLocaleString('en-US');
+ const same=([x,y,z])=>y===r&&z===t;
+ q('#caption').textContent='Price in million EGP · '+rows.filter(same).length+' of 37 listings match these room counts';
+ const X=x=>44+(x-70)*2.2,Y=y=>246-50*y;
+ let svg='<g font-size="13" fill="#486270" text-anchor="middle">';
+ for(let y=0;y<=4;y++)svg+='<path stroke="#e0e8e8" d="M44 '+Y(y)+'h374"/><text x="23" y="'+(Y(y)+4)+'">'+y+'</text>';
+ for(let x of [70,110,150,190,240])svg+='<text x="'+X(x)+'" y="267">'+x+'</text>';
+ svg+='<text x="231" y="287">Area (m²)</text></g>';
+ for(let match of [false,true])rows.forEach((row,i)=>{if(same(row)===match)svg+='<circle cx="'+X(row[0])+'" cy="'+Y(prices[i])+'" r="4.5" fill="'+(match?'#087970':'#adbdca')+'"/>'});
+ const cy=x=>Y(predict(x)/1e6);
+ q('svg').innerHTML=svg+'<path d="M44 '+cy(70)+' L418 '+cy(240)+'" stroke="#ca5228" stroke-width="3"/><path d="M'+X(a)+' '+cy(a)+' V246" stroke="#ca5228" stroke-dasharray="4 4"/><circle cx="'+X(a)+'" cy="'+cy(a)+'" r="7" fill="#ca5228" stroke="white" stroke-width="2"/>';
+}
+q('form').oninput=draw;q('form').onreset=()=>setTimeout(draw);draw();
+</script></html>
